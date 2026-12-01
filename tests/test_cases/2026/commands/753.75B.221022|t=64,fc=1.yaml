@@ -2,10 +2,10 @@ command_id: 753.75B.221022|t=64,fc=1
 test_cases:
 - expected_values:
     CROSSTREK_TP_FL: 32.4
-    CROSSTREK_TP_FR: 30.4
-    CROSSTREK_TP_RL: 32.8
+    CROSSTREK_TP_FR: 30.2
+    CROSSTREK_TP_RL: 32.6
     CROSSTREK_TP_RR: 32.2
-  response: 75B07621022A298A1A4
+  response: 75B07621022A297A1A3
 - expected_values:
     CROSSTREK_TP_FL: 32.4
     CROSSTREK_TP_FR: 32.8
