@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     EQ_RAT: 0.995
   response: 7E80441447F5C
+- expected_values:
+    EQ_RAT: 0.99686
+  response: 7E80441447F99
+- expected_values:
+    EQ_RAT: 0.99802
+  response: 7E80441447FBF
+- expected_values:
+    EQ_RAT: 1
+  response: '7E80441448000'
