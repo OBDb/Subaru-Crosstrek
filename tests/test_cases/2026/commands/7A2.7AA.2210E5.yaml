@@ -4,6 +4,18 @@ test_cases:
     CROSSTREK_ODO_7A2_10E5: 998
   response: 7AA056210E501F3
 - expected_values:
+    CROSSTREK_ODO_7A2_10E5: 1022
+  response: 7AA056210E501FF
+- expected_values:
+    CROSSTREK_ODO_7A2_10E5: 1024
+  response: 7AA056210E50200
+- expected_values:
+    CROSSTREK_ODO_7A2_10E5: 1026
+  response: 7AA056210E50201
+- expected_values:
+    CROSSTREK_ODO_7A2_10E5: 1028
+  response: 7AA056210E50202
+- expected_values:
     CROSSTREK_ODO_7A2_10E5: 1138
   response: 7AA056210E50239
 - expected_values:
