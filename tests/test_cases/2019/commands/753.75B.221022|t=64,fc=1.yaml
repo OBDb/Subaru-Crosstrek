@@ -8,6 +8,12 @@ test_cases:
     2210221
     75B07621022A200ADB7
 - expected_values:
+    CROSSTREK_TP_FL: null
+    CROSSTREK_TP_FR: null
+    CROSSTREK_TP_RL: null
+    CROSSTREK_TP_RR: null
+  response: 75B0762102200000000
+- expected_values:
     CROSSTREK_TP_FL: 27.2
     CROSSTREK_TP_FR: 34.6
     CROSSTREK_TP_RL: 34.2
@@ -19,15 +25,15 @@ test_cases:
     CROSSTREK_TP_RR: 32.8
   response: 75B076210229600A4AC
 - expected_values:
+    CROSSTREK_TP_FL: 30.2
+    CROSSTREK_TP_RR: 33.6
+  response: 75B076210229700A800
+- expected_values:
     CROSSTREK_TP_FL: 31
     CROSSTREK_TP_FR: 30.6
     CROSSTREK_TP_RL: 24.2
     CROSSTREK_TP_RR: 24.6
   response: 75B076210229B997B79
-- expected_values:
-    CROSSTREK_TP_FL: 31.2
-    CROSSTREK_TP_RR: 33.2
-  response: 75B076210229C00A600
 - expected_values:
     CROSSTREK_TP_FL: 32
     CROSSTREK_TP_FR: 39.8
