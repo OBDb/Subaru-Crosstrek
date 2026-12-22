@@ -32,6 +32,7 @@ supported_commands_by_ecu:
   - 7B0.7B8.221027|t=64,fc=1:CROSSTREK_RL_VSS
   - 7B0.7B8.221029|t=64,fc=1:CROSSTREK_STEER_ANGLE
   "7DF":
+  - 7DF.0104
   - 7DF.0143
   - 7DF.015B
   "7E0":
