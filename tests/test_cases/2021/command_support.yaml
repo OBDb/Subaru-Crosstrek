@@ -225,6 +225,17 @@ supported_commands_by_ecu:
   - 7E1.7E9.0105
   - 7E1.7E9.010D
 unsupported_commands_by_ecu:
+  "686A":
+  - 686A.0104|p=9141-2:LOAD_PCT
+  - 686A.0106|p=9141-2:SHRTFT1
+  - 686A.010C|p=9141-2:RPM
+  - 686A.010D|p=9141-2:VSS
+  - 686A.010F|p=9141-2:IAT
+  - 686A.0110|p=9141-2:MAF
+  - 686A.0111|p=9141-2:TP
+  - 686A.0131|p=9141-2:CLR_DIST
+  - 686A.0143|p=9141-2:LOAD_ABS
+  - 686A.0144|p=9141-2:EQ_RAT
   "746":
   - '746.221032'
   "7A2":
