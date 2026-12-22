@@ -10,8 +10,8 @@ test_cases:
     CROSSTREK_ODO: 77824
   response: 7E8056210E59800
 - expected_values:
-    CROSSTREK_ODO: 101452
-  response: 7E8056210E5C626
+    CROSSTREK_ODO: 92556
+  response: 7E8056210E5B4C6
 - expected_values:
     CROSSTREK_ODO: 131070
   response: 7E8056210E5FFFF

@@ -1,6 +1,11 @@
 command_id: 7E0.7E8.22101E
 test_cases:
 - expected_values:
+    CROSSTREK_TRIP_CNT: 10577
+  response: |-
+    7E8100962101E295100
+    7E821002E4100000000
+- expected_values:
     CROSSTREK_TRIP_CNT: 12804
   response: |-
     7E8100962101E320400

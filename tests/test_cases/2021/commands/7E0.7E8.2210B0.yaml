@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2210B0
 test_cases:
 - expected_values:
+    CROSSTREK_TUMBLE_GEN_VLV_POS_SENS: 1.16
+  response: 7E8046210B03A
+- expected_values:
     CROSSTREK_TUMBLE_GEN_VLV_POS_SENS: 1.18
   response: 7E8046210B03B
 - expected_values:
