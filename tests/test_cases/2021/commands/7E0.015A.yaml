@@ -1,0 +1,5 @@
+command_id: 7E0.015A
+test_cases:
+- expected_values:
+    APP_R: 1.17647
+  response: 7E803415A03

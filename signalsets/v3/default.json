@@ -40,7 +40,7 @@
   "signals": [
     {"id": "CROSSTREK_FUEL_INJECTOR_2_PULSE_WIDTH", "path": "Fuel", "fmt": { "len": 8, "max": 65.28, "div": 3.90625, "unit": "milliseconds" }, "name": "Fuel injector #2 pulse width"}
   ]},
-{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "10A5"}, "freq": 30, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "10A5"}, "freq": 30, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2018, 2019, 2020, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "CROSSTREK_ODO_7A2_10A5", "path": "Trips", "fmt": { "len": 16, "max": 131070, "mul": 2, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
@@ -288,11 +288,11 @@
   "signals": [
     {"id": "CROSSTREK_STOP_LIGHT_SWITCH", "path": "Lights", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Stop light switch"}
   ]},
-{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1231"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1231"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2019, 2020], "from": 2022 },
   "signals": [
     {"id": "CROSSTREK_CC_SET_COAST_SWITCH", "path": "Cruise control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control set/coast switch"}
   ]},
-{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1232"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1232"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2019, 2020], "from": 2022 },
   "signals": [
     {"id": "CROSSTREK_CC_RESUME_ACCELERATE_SWITCH", "path": "Cruise control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control resume/accelerate switch"}
   ]},
@@ -300,7 +300,7 @@
   "signals": [
     {"id": "CROSSTREK_BRAKE_SWITCH", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake switch"}
   ]},
-{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1234"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1234"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2019, 2020], "from": 2022 },
   "signals": [
     {"id": "CROSSTREK_CC_MAIN_TOGGLE_SWITCH", "path": "Cruise control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control main toggle switch"}
   ]},
