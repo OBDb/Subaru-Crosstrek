@@ -1,11 +1,8 @@
 command_id: 7E0.012F
 test_cases:
 - expected_values:
-    FLI: 34.5098
-  response: '7E8 03 41 2F 58 '
-- expected_values:
-    FLI: 69.80392
-  response: '7E8 03 41 2F B2 '
+    FLI: 25.88235
+  response: '7E8 03 41 2F 42 '
 - expected_values:
     FLI: 94.90196
   response: '7E8 03 41 2F F2 '
