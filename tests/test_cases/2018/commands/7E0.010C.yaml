@@ -7,11 +7,11 @@ test_cases:
     RPM: 724
   response: '7E8 04 41 0C 0B 50 '
 - expected_values:
+    RPM: 727.75
+  response: '7E8 04 41 0C 0B 5F '
+- expected_values:
     RPM: 958.25
   response: '7E8 04 41 0C 0E F9 '
-- expected_values:
-    RPM: 1599.75
-  response: '7E8 04 41 0C 18 FF '
 - expected_values:
     RPM: 3286
   response: '7E8 04 41 0C 33 58 '

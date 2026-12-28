@@ -1,6 +1,12 @@
 command_id: 753.75B.221022|t=64,fc=1
 test_cases:
 - expected_values:
+    CROSSTREK_TP_FL: 31.6
+    CROSSTREK_TP_FR: 32.4
+    CROSSTREK_TP_RL: 30
+    CROSSTREK_TP_RR: 31.6
+  response: '75B 07 62 10 22 9E A2 9E 96 '
+- expected_values:
     CROSSTREK_TP_FL: 32.2
     CROSSTREK_TP_FR: 32.8
     CROSSTREK_TP_RL: 31.4
